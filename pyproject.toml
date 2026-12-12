@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "oissyntheticdata"
 dynamic = ["version"]                 # read from VERSION in gov_one.py, the single source
-description = "Profile a folder of Excel / CSV files into aggregate-only JSON, rebuild synthetic files from the JSON, and run your own statistics script on both. One file, standard library only, offline. An OIS tool."
+description = "Profile a folder of Excel / CSV files into aggregate-only JSON, rebuild synthetic files from the JSON, and run your own statistics script on both. One file, standard library only, offline: runs on-premises in air-gapped environments with zero egress. An OIS tool."
 readme = "README.md"
 requires-python = ">=3.8"
 license = "MIT"
@@ -16,6 +16,7 @@ keywords = [
     "synthetic data", "statistical disclosure control", "privacy",
     "secure research", "microdata", "data profiling", "excel",
     "referential integrity", "government data",
+    "air-gapped", "on-premises", "zero egress", "offline",
 ]
 classifiers = [
     "Development Status :: 4 - Beta",

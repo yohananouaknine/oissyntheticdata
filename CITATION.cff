@@ -22,10 +22,14 @@ keywords:
   - microdata
   - k-anonymity
   - referential integrity
+  - air-gapped
+  - on-premises
+  - zero egress
 abstract: >-
   oissyntheticdata is a zero-dependency, pure-Python tool, the single file
   gov_one.py, for offices whose confidential data is a folder of Excel and CSV
-  files. On the premises it profiles the folder into aggregate-only JSON files:
+  files. It runs fully on-premises, including in air-gapped environments, with
+  zero egress. On the premises it profiles the folder into aggregate-only JSON files:
   counts, shares and rounded quantiles, with no count below a minimum (5 by
   default), dates by month and weekday only, and identifiers described by shape
   only. Off the premises the same file rebuilds synthetic files from the JSON

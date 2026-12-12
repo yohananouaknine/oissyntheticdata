@@ -1,6 +1,8 @@
 # oissyntheticdata (gov_one)
 
 One file, `gov_one.py`. Python standard library only: no other package, no internet.
+It runs fully on-premises, including on a classified network in an isolated, air-gapped environment,
+with zero egress: see [Air-gapped and on-premises use](#air-gapped-and-on-premises-use).
 Tested on Python 3.15 (Windows), on invented data only.
 
 It follows one flow, for any office whose data is a folder of Excel / CSV files:
@@ -90,6 +92,19 @@ Real files win over synthetic ones automatically; the report loses the synthetic
 | A table with fewer than 20 rows | shape only |
 
 No row is copied. The minimum count is 5; change it with `--k 10`.
+
+## Air-gapped and on-premises use
+
+The tool is built for a closed internal environment: a classified or isolated network that is cut off
+from every external network (air-gapped), under strict compartmentalisation and permissions.
+
+| Requirement of the closed environment | How the tool meets it |
+|---|---|
+| Full on-premises run (100% on-premise) | One file next to the data, run with the Python already on the machine. Nothing is installed and no cloud service is used. |
+| Zero egress | The code holds no network call: no telemetry, no licence check, no crash report, no update check. |
+| Offline licensing | MIT licence. There is no licence key and nothing to activate. |
+| Supply chain | Standard library only. The software bill of materials (SBOM) is one file, readable in full by the information-security unit before it is carried in. |
+| Controlled release | Only the aggregate-only `to_send` folder leaves, after the person who approves it has read `profile_summary.md`. |
 
 A column that is **labels + counts** sends its values as written. If such a column holds names of people
 under a header the tool did not recognise, hide it (next section). This is the one thing to check by eye.
