@@ -53,11 +53,18 @@ paste the CHANGELOG entry → Publish release.
 
 Pushing a tag alone does not create a Release and does not reach Zenodo.
 
+## Status of 3.0.1
+
+- PyPI: published 2026-12-12. A documentation-only release; the tool is the same as 3.0.0.
+- GitHub: commit and tag `v3.0.1` pushed 2026-12-12. The archive on PyPI holds the same
+  files as the tag.
+- Zenodo: no Release was published for `v3.0.0` or `v3.0.1`, so the latest archived
+  version is an earlier one.
+- R: `gov_one.R` and the R package stay at 3.0.0.
+- `paper.md`, `paper.bib` and `oissyntheticdata_JOSS_paper.docx` describe the
+  four-stage tool of version 2.2.0. They were left as they are.
+
 ## Status of 3.0.0
 
 - PyPI: published 2026-11-12.
 - GitHub: commit and tag `v3.0.0` pushed 2026-11-13.
-- Zenodo: no Release was published for `v3.0.0`, so the latest archived version is
-  an earlier one.
-- `paper.md`, `paper.bib` and `oissyntheticdata_JOSS_paper.docx` describe the
-  four-stage tool of version 2.2.0. They were left as they are.
