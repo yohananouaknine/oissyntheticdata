@@ -8,9 +8,9 @@ authors:
     orcid: "https://orcid.org/0000-0002-4186-7351"
     email: "yohanan.ouaknine@ois.co.il"
     affiliation: "OIS (https://ois.co.il); formerly Head of the Research Branch, Israel Prison Service"
-version: "3.0.0"
+version: "3.0.1"
 doi: "10.5281/zenodo.20632932"
-date-released: "2026-11-12"
+date-released: "2026-12-12"
 license: MIT
 repository-code: "https://github.com/yohananouaknine/oissyntheticdata"
 url: "https://ois.co.il"

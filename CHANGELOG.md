@@ -1,5 +1,15 @@
 # Changelog
 
+## [3.0.1] - 2026-12-12
+
+Documentation only. The tool does the same as 3.0.0; only its version line changed.
+
+### Changed
+- README: a section on air-gapped and on-premises use (full on-premises run, zero egress,
+  no licence key, one-file software bill of materials, controlled release), and a link to the
+  R package.
+- Package summary and keywords on PyPI, and the citation file, carry the same terms.
+
 ## [3.0.0] - 2026-11-12
 
 A different tool under the same name. **Not compatible with 2.x.**

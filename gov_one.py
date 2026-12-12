@@ -43,7 +43,7 @@ import argparse
 import datetime
 
 sys.dont_write_bytecode = True
-VERSION = 'gov_one 3.0.0 offline (2026-11-12)'      # on PyPI: oissyntheticdata, same version number
+VERSION = 'gov_one 3.0.1 offline (2026-12-12)'      # on PyPI: oissyntheticdata, same version number
 
 # ==============================================================================
 #  Settings.  Edit here, or -- on the premises -- in gov_one_settings.json.
